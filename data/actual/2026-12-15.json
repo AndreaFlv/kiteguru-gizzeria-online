@@ -1,6 +1,6 @@
 {
-  "collected_at_utc": "2026-12-15T14:41:18+00:00",
-  "complete_useful_hours": false,
+  "collected_at_utc": "2026-12-16T08:56:26+00:00",
+  "complete_useful_hours": true,
   "date": "2026-12-15",
   "hours": [
     {
@@ -39,11 +39,39 @@
       "wind_speed_kn": 10.1
     },
     {
-      "direction_cardinal": "WNW",
-      "direction_deg": 303.5344004881697,
+      "direction_cardinal": "NW",
+      "direction_deg": 304.0967913088194,
       "hour": 15,
-      "wind_gust_kn": 14.6,
-      "wind_speed_kn": 9.3
+      "wind_gust_kn": 17.3,
+      "wind_speed_kn": 9.5
+    },
+    {
+      "direction_cardinal": "NW",
+      "direction_deg": 321.9407238803027,
+      "hour": 16,
+      "wind_gust_kn": 15.7,
+      "wind_speed_kn": 6.0
+    },
+    {
+      "direction_cardinal": "N",
+      "direction_deg": 354.84500624262654,
+      "hour": 17,
+      "wind_gust_kn": 10.8,
+      "wind_speed_kn": 4.0
+    },
+    {
+      "direction_cardinal": "N",
+      "direction_deg": 1.2566101682348654,
+      "hour": 18,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 8.1
+    },
+    {
+      "direction_cardinal": "NNW",
+      "direction_deg": 342.5022208451424,
+      "hour": 19,
+      "wind_gust_kn": 12.4,
+      "wind_speed_kn": 5.9
     }
   ],
   "schema_version": 1,
