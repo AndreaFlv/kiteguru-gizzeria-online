@@ -1,0 +1,230 @@
+{
+  "hours": [
+    {
+      "boundary_layer_height_m": 665.0,
+      "cape_jkg": 0.0,
+      "direction_cardinal": "WSW",
+      "direction_deg": 243.0,
+      "hour": 10,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 15.0,
+      "radiation": 156.0,
+      "raw_gust_kn": 6.6,
+      "raw_speed_kn": 3.9,
+      "regional": {
+        "cross_isthmus": -10.5,
+        "dP_ionio_mare": -1.0,
+        "dT_land_sea": -5.3,
+        "dT_land_sst": -7.2,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 9.4
+      },
+      "scenario_speed_kn": 3.9,
+      "weather_code": 3
+    },
+    {
+      "boundary_layer_height_m": 710.0,
+      "cape_jkg": 40.0,
+      "direction_cardinal": "WSW",
+      "direction_deg": 258.0,
+      "hour": 11,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 18.0,
+      "radiation": 166.0,
+      "raw_gust_kn": 8.4,
+      "raw_speed_kn": 4.8,
+      "regional": {
+        "cross_isthmus": -11.4,
+        "dP_ionio_mare": -0.8,
+        "dT_land_sea": -4.5,
+        "dT_land_sst": -6.5,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 8.7
+      },
+      "scenario_speed_kn": 5.39714060196169,
+      "weather_code": 3
+    },
+    {
+      "boundary_layer_height_m": 775.0,
+      "cape_jkg": 90.0,
+      "direction_cardinal": "W",
+      "direction_deg": 280.0,
+      "hour": 12,
+      "precipitation_mm": 0.1,
+      "precipitation_probability_pct": 40.0,
+      "radiation": 147.0,
+      "raw_gust_kn": 8.2,
+      "raw_speed_kn": 4.3,
+      "regional": {
+        "cross_isthmus": -12.0,
+        "dP_ionio_mare": -1.1,
+        "dT_land_sea": -3.6,
+        "dT_land_sst": -6.1,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 8.4
+      },
+      "scenario_speed_kn": 5.080150061055375,
+      "weather_code": 61
+    },
+    {
+      "boundary_layer_height_m": 765.0,
+      "cape_jkg": 140.0,
+      "direction_cardinal": "W",
+      "direction_deg": 276.0,
+      "hour": 13,
+      "precipitation_mm": 0.2,
+      "precipitation_probability_pct": 53.0,
+      "radiation": 140.0,
+      "raw_gust_kn": 9.5,
+      "raw_speed_kn": 5.3,
+      "regional": {
+        "cross_isthmus": -12.4,
+        "dP_ionio_mare": -1.0,
+        "dT_land_sea": -3.5,
+        "dT_land_sst": -6.7,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 7.2
+      },
+      "scenario_speed_kn": 6.28090331857309,
+      "weather_code": 61
+    },
+    {
+      "boundary_layer_height_m": 570.0,
+      "cape_jkg": 60.0,
+      "direction_cardinal": "W",
+      "direction_deg": 273.0,
+      "hour": 14,
+      "precipitation_mm": 0.2,
+      "precipitation_probability_pct": 43.0,
+      "radiation": 151.0,
+      "raw_gust_kn": 9.5,
+      "raw_speed_kn": 4.1,
+      "regional": {
+        "cross_isthmus": -12.4,
+        "dP_ionio_mare": -1.0,
+        "dT_land_sea": -4.1,
+        "dT_land_sst": -7.8,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 7.1
+      },
+      "scenario_speed_kn": 5.349848948293063,
+      "weather_code": 61
+    },
+    {
+      "boundary_layer_height_m": 515.0,
+      "cape_jkg": 100.0,
+      "direction_cardinal": "WSW",
+      "direction_deg": 243.0,
+      "hour": 15,
+      "precipitation_mm": 0.5,
+      "precipitation_probability_pct": 28.0,
+      "radiation": 82.0,
+      "raw_gust_kn": 7.6,
+      "raw_speed_kn": 4.3,
+      "regional": {
+        "cross_isthmus": -10.6,
+        "dP_ionio_mare": -0.8,
+        "dT_land_sea": -4.8,
+        "dT_land_sst": -8.3,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 4.7
+      },
+      "scenario_speed_kn": 5.0175,
+      "weather_code": 80
+    },
+    {
+      "boundary_layer_height_m": 555.0,
+      "cape_jkg": 30.0,
+      "direction_cardinal": "WSW",
+      "direction_deg": 245.0,
+      "hour": 16,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 20.0,
+      "radiation": 90.0,
+      "raw_gust_kn": 8.2,
+      "raw_speed_kn": 4.1,
+      "regional": {
+        "cross_isthmus": -8.6,
+        "dP_ionio_mare": -0.8,
+        "dT_land_sea": -5.7,
+        "dT_land_sst": -8.9,
+        "sea_surface_temp_c": 17.6,
+        "synoptic_kn": 7.3
+      },
+      "scenario_speed_kn": 4.844943081764077,
+      "weather_code": 3
+    },
+    {
+      "boundary_layer_height_m": 195.0,
+      "cape_jkg": 0.0,
+      "direction_cardinal": "WSW",
+      "direction_deg": 243.0,
+      "hour": 17,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 15.0,
+      "radiation": 7.0,
+      "raw_gust_kn": 7.0,
+      "raw_speed_kn": 1.7,
+      "regional": {
+        "cross_isthmus": -6.9,
+        "dP_ionio_mare": -0.5,
+        "dT_land_sea": -7.7,
+        "dT_land_sst": -10.8,
+        "sea_surface_temp_c": 17.5,
+        "synoptic_kn": 9.5
+      },
+      "scenario_speed_kn": 1.7,
+      "weather_code": 1
+    },
+    {
+      "boundary_layer_height_m": 150.0,
+      "cape_jkg": 10.0,
+      "direction_cardinal": "E",
+      "direction_deg": 90.0,
+      "hour": 18,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 5.0,
+      "radiation": 0.0,
+      "raw_gust_kn": 2.5,
+      "raw_speed_kn": 1.4,
+      "regional": {
+        "cross_isthmus": -6.3,
+        "dP_ionio_mare": -0.4,
+        "dT_land_sea": -9.4,
+        "dT_land_sst": -12.4,
+        "sea_surface_temp_c": 17.5,
+        "synoptic_kn": 10.2
+      },
+      "scenario_speed_kn": 1.4,
+      "weather_code": 0
+    },
+    {
+      "boundary_layer_height_m": 65.0,
+      "cape_jkg": 10.0,
+      "direction_cardinal": "E",
+      "direction_deg": 85.0,
+      "hour": 19,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 0.0,
+      "radiation": 0.0,
+      "raw_gust_kn": 3.7,
+      "raw_speed_kn": 2.3,
+      "regional": {
+        "cross_isthmus": -4.8,
+        "dP_ionio_mare": -0.2,
+        "dT_land_sea": -9.6,
+        "dT_land_sst": -12.4,
+        "sea_surface_temp_c": 17.5,
+        "synoptic_kn": 8.8
+      },
+      "scenario_speed_kn": 2.3,
+      "weather_code": 0
+    }
+  ],
+  "made_at_utc": "2026-12-23T23:44:27+00:00",
+  "scenario_status": "uncalibrated_physical_prior",
+  "schema_version": 1,
+  "source": "Open-Meteo Forecast API",
+  "spot": "Gizzeria / Hang Loose Beach",
+  "target_date": "2026-12-25"
+}
