@@ -1,0 +1,80 @@
+{
+  "collected_at_utc": "2027-01-02T00:44:40+00:00",
+  "complete_useful_hours": true,
+  "date": "2027-01-01",
+  "hours": [
+    {
+      "direction_cardinal": "NW",
+      "direction_deg": 310.0362221240228,
+      "hour": 10,
+      "wind_gust_kn": 24.3,
+      "wind_speed_kn": 18.2
+    },
+    {
+      "direction_cardinal": "NW",
+      "direction_deg": 309.6332297240993,
+      "hour": 11,
+      "wind_gust_kn": 23.8,
+      "wind_speed_kn": 18.3
+    },
+    {
+      "direction_cardinal": "NW",
+      "direction_deg": 309.0332200876387,
+      "hour": 12,
+      "wind_gust_kn": 23.2,
+      "wind_speed_kn": 15.4
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 302.3322809091779,
+      "hour": 13,
+      "wind_gust_kn": 21.6,
+      "wind_speed_kn": 16.5
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 298.9664334476471,
+      "hour": 14,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 16.0
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 300.1952643286918,
+      "hour": 15,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 15.0
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 292.6032633102284,
+      "hour": 16,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 15.8
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 287.4344373429896,
+      "hour": 17,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 15.8
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 286.6958838946111,
+      "hour": 18,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 16.1
+    },
+    {
+      "direction_cardinal": "WNW",
+      "direction_deg": 288.23852491904097,
+      "hour": 19,
+      "wind_gust_kn": 20.5,
+      "wind_speed_kn": 15.9
+    }
+  ],
+  "schema_version": 1,
+  "source": "Holfuy (grafico pubblico)",
+  "spot": "Gizzeria / Hang Loose Beach"
+}
